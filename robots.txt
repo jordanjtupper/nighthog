@@ -1,5 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.nighthogbr.com/</loc></url>
-  <url><loc>https://www.nighthogbr.com/jordan-tupper.html</loc></url>
-</urlset>
+User-agent: *
+Allow: /
+
+Sitemap: https://www.nighthogbr.com/sitemap.xml

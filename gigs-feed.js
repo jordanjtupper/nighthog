@@ -104,7 +104,7 @@ window.NIGHT_HOG_GIGS = [
     displayTime: "TBA"
   },
   {
-    date: "2026-10-17",
+    date: "2027-01-09",
     startTime: "21:00",
     endTime: "01:00",
     venue: "BeerBellys",
@@ -113,16 +113,16 @@ window.NIGHT_HOG_GIGS = [
     status: "public"
   },
   {
-    date: "2026-10-24",
+    date: "2027-01-23",
     startTime: "21:00",
-    endTime: "00:00",
-    venue: "The Moonlight Inn",
-    city: "French Settlement",
+    endTime: "01:00",
+    venue: "Ralph's Tavern Rakkasan",
+    city: "St. Francisville",
     state: "LA",
     status: "public"
   },
   {
-    date: "2026-12-19",
+    date: "2026-12-12",
     startTime: "21:00",
     endTime: "00:00",
     venue: "The Moonlight Inn",
